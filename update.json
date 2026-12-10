@@ -1,11 +1,11 @@
 {
   "versionCode": 2,
   "versionName": "1.1.0",
-  "packageUrlDoubao": "https://aka.doubaocdn.com/s/1sAbSslkSZ",
+  "packageUrlDoubao": "https://aka.doubaocdn.com/s/jP91RddQhC",
   "packageUrlGithub": "",
-  "size": 64901257,
-  "sha256": "c25deee8278e631d3e662ec4609e80afac8c2e9331a5d383c97893e6a41db562",
-  "releaseDate": "2026-12-10",
-  "notes": "新增检查更新：启动后静默检查（默认 3 天一次，可在 config.json 改 AutoCheckDays），菜单 ☰ → 检查更新 可手动检查。同时查 jsDelivr、raw 直链、Contents API 三个源取最高版本，发现新版本时显示更新内容与包大小，下载后校验大小和 SHA-256，确认后自动关闭、由后台脚本替换文件并重新打开；UserData、Cookie、登录状态与 config.json 全部保留。",
+  "size": 64901376,
+  "sha256": "2ecab8b5882bd8404321240fce5e8ab96f791364ff789aa418fe28c6ad6dc2f6",
+  "releaseDate": "2026-12-10T04:46:27Z",
+  "notes": "新增检查更新：启动后静默检查（默认 3 天一次，可在 config.json 改 AutoCheckDays），菜单 ☰ → 检查更新 可手动检查。同时查 GitHub API、jsDelivr、raw 三个源，版本号相同则取发布日期更新的一份；发现新版本时显示更新内容与包大小，下载后校验大小和 SHA-256，确认后自动关闭、由后台脚本替换文件并重新打开；UserData、Cookie、登录状态与 config.json 全部保留。",
   "channel": "stable"
 }
