@@ -1,11 +1,11 @@
 {
-  "versionCode": 8,
-  "versionName": "1.2.2",
-  "packageUrlDoubao": "https://aka.doubaocdn.com/s/9LhaSooEYt",
+  "versionCode": 9,
+  "versionName": "1.2.3",
+  "packageUrlDoubao": "https://aka.doubaocdn.com/s/TglKLv8BSm",
   "packageUrlGithub": "",
-  "size": 64931104,
-  "sha256": "3018bb1679b3dd8d23639f751d336a3951ae2eb31ee84189bfb15c1202192b96",
-  "releaseDate": "2026-12-10T05:10:12Z",
-  "notes": "启动时每次自动检查更新（可在 ☰ 菜单开关）：发现新版本弹窗三选——立即更新 / 稍后 / 跳过此版本；下载后自动校验 SHA-256，原地覆盖，UserData 与配置不变。新增下载列表：工具栏 ⤓ 按钮带进行中数量角标（Ctrl+J），下载自动弹出列表且不阻挡浏览；列表支持进度、打开文件、在文件夹中显示、打开所在文件夹、取消下载、复制下载地址、清除记录，右键菜单齐全。",
+  "size": 64934376,
+  "sha256": "6ed88a98a6e8dc71c84dbda467508c8d37a32c72a831e8a36c3eafa0cb9f123f",
+  "releaseDate": "2026-12-10T13:15:00Z",
+  "notes": "外观统一升级：工具栏按钮改为无边框圆角悬停样式，地址栏改为圆角描边输入框（获得焦点时描边变蓝），书签栏改成自适应宽度的胶囊，状态栏分左右两区（右侧显示缩放比例与进行中下载数），工具栏与状态栏各加一条细分隔线，标签页之间留出缝隙、选中页更接近 Edge 的浮起感，标签条尾部新增「+」新建按钮，右键菜单改为浅色低对比度渲染，书签/历史/下载三个管理窗口按钮统一成圆角白底。功能与数据位置不变。",
   "channel": "stable"
 }
