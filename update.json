@@ -1,11 +1,11 @@
 {
-  "versionCode": 2,
-  "versionName": "1.1.0",
-  "packageUrlDoubao": "https://aka.doubaocdn.com/s/jP91RddQhC",
+  "versionCode": 3,
+  "versionName": "1.1.1",
+  "packageUrlDoubao": "https://aka.doubaocdn.com/s/AjHAt6NJlM",
   "packageUrlGithub": "",
-  "size": 64901376,
-  "sha256": "2ecab8b5882bd8404321240fce5e8ab96f791364ff789aa418fe28c6ad6dc2f6",
-  "releaseDate": "2026-12-10T04:46:27Z",
-  "notes": "新增检查更新：启动后静默检查（默认 3 天一次，可在 config.json 改 AutoCheckDays），菜单 ☰ → 检查更新 可手动检查。同时查 GitHub API、jsDelivr、raw 三个源，版本号相同则取发布日期更新的一份；发现新版本时显示更新内容与包大小，下载后校验大小和 SHA-256，确认后自动关闭、由后台脚本替换文件并重新打开；UserData、Cookie、登录状态与 config.json 全部保留。",
+  "size": 64901778,
+  "sha256": "fa86c80ab07d39664b264efbdc56862c40dd23e02e6cf96e3705a37d3bb0930e",
+  "releaseDate": "2026-12-10T04:49:00Z",
+  "notes": "更新改为硬性原地覆盖：程序始终留在原来那个文件夹，文件夹名、exe 路径与文件名都不变，只替换程序文件。更新脚本内置保护名单（UserData、config.json、session.json、browser.log、update），即使更新包里误带了这些名字也一律跳过，数据不可能被替换或搬走。更新前先校验包内必须有 PortableBrowser.exe，结构不对直接报错不落盘。",
   "channel": "stable"
 }
