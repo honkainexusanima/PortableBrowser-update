@@ -1,11 +1,11 @@
 {
-  "versionCode": 3,
-  "versionName": "1.1.1",
-  "packageUrlDoubao": "https://aka.doubaocdn.com/s/AjHAt6NJlM",
+  "versionCode": 4,
+  "versionName": "1.1.2",
+  "packageUrlDoubao": "https://aka.doubaocdn.com/s/R9PjwOLK00",
   "packageUrlGithub": "",
-  "size": 64901778,
-  "sha256": "fa86c80ab07d39664b264efbdc56862c40dd23e02e6cf96e3705a37d3bb0930e",
-  "releaseDate": "2026-12-10T04:49:00Z",
-  "notes": "更新改为硬性原地覆盖：程序始终留在原来那个文件夹，文件夹名、exe 路径与文件名都不变，只替换程序文件。更新脚本内置保护名单（UserData、config.json、session.json、browser.log、update），即使更新包里误带了这些名字也一律跳过，数据不可能被替换或搬走。更新前先校验包内必须有 PortableBrowser.exe，结构不对直接报错不落盘。",
+  "size": 64908539,
+  "sha256": "a57eaae45f579ceab87a7e1d7803c123769d8f7d12af3811be94fe6a4a129f09",
+  "releaseDate": "2026-12-10T04:54:35Z",
+  "notes": "新增导出用户数据（菜单 ☰ → 导出用户数据…）：可导出明文 Cookie（cookies.txt 为 Netscape 格式，curl / wget / yt-dlp 可直接用；cookies.json 带 domain、path、过期时间、HttpOnly、SameSite），并可选备份整个 UserData（含 Cookie 数据库与登录态，默认跳过缓存、update、Downloads）。导出过程只读，不改动程序目录和 UserData。",
   "channel": "stable"
 }
