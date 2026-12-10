@@ -1,11 +1,11 @@
 {
-  "versionCode": 4,
-  "versionName": "1.1.2",
-  "packageUrlDoubao": "https://aka.doubaocdn.com/s/R9PjwOLK00",
+  "versionCode": 5,
+  "versionName": "1.1.3",
+  "packageUrlDoubao": "https://aka.doubaocdn.com/s/ivTMLXDia3",
   "packageUrlGithub": "",
-  "size": 64908539,
-  "sha256": "a57eaae45f579ceab87a7e1d7803c123769d8f7d12af3811be94fe6a4a129f09",
-  "releaseDate": "2026-12-10T04:54:35Z",
-  "notes": "新增导出用户数据（菜单 ☰ → 导出用户数据…）：可导出明文 Cookie（cookies.txt 为 Netscape 格式，curl / wget / yt-dlp 可直接用；cookies.json 带 domain、path、过期时间、HttpOnly、SameSite），并可选备份整个 UserData（含 Cookie 数据库与登录态，默认跳过缓存、update、Downloads）。导出过程只读，不改动程序目录和 UserData。",
+  "size": 64911178,
+  "sha256": "f70c5d2957147bdd7b5e5d6c688d0c809bb2d858de90c408268f77dd788abd69",
+  "releaseDate": "2026-12-10T04:57:20Z",
+  "notes": "每个标签页右侧新增关闭叉号：鼠标悬停变红，左键点击直接关闭对应标签（不需先切过去），中键点标签任意位置也可关闭；关闭后右侧标签自动补齐，标签宽度随标题自适应。原有工具栏 ✕、Ctrl+W 不受影响。",
   "channel": "stable"
 }
