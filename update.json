@@ -1,11 +1,11 @@
 {
-  "versionCode": 7,
-  "versionName": "1.2.1",
-  "packageUrlDoubao": "https://aka.doubaocdn.com/s/HhgKz0cFes",
+  "versionCode": 8,
+  "versionName": "1.2.2",
+  "packageUrlDoubao": "https://aka.doubaocdn.com/s/9LhaSooEYt",
   "packageUrlGithub": "",
-  "size": 64929734,
-  "sha256": "9be169e6e3814b48f904da53db9395d3fb2040e49a6d4d6e9696cce5b6b6f10f",
-  "releaseDate": "2026-12-10T05:07:34Z",
-  "notes": "标签页可以拖动排序了（像 Edge）：按住标签左右拖，被拖的标签变淡、跟随鼠标显示浮动标签，落点处显示蓝色竖条，松手即重排；拖动不会刷新页面，地址栏也不会闪。会话恢复按新顺序保存。",
+  "size": 64931104,
+  "sha256": "3018bb1679b3dd8d23639f751d336a3951ae2eb31ee84189bfb15c1202192b96",
+  "releaseDate": "2026-12-10T05:10:12Z",
+  "notes": "启动时每次自动检查更新（可在 ☰ 菜单开关）：发现新版本弹窗三选——立即更新 / 稍后 / 跳过此版本；下载后自动校验 SHA-256，原地覆盖，UserData 与配置不变。新增下载列表：工具栏 ⤓ 按钮带进行中数量角标（Ctrl+J），下载自动弹出列表且不阻挡浏览；列表支持进度、打开文件、在文件夹中显示、打开所在文件夹、取消下载、复制下载地址、清除记录，右键菜单齐全。",
   "channel": "stable"
 }
