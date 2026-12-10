@@ -1,11 +1,11 @@
 {
-  "versionCode": 6,
-  "versionName": "1.2.0",
-  "packageUrlDoubao": "https://aka.doubaocdn.com/s/ZufEcKFn1b",
+  "versionCode": 7,
+  "versionName": "1.2.1",
+  "packageUrlDoubao": "https://aka.doubaocdn.com/s/HhgKz0cFes",
   "packageUrlGithub": "",
-  "size": 64928746,
-  "sha256": "a7857ab756807c4f0a311b852b76062572ab629b0f79313380b36ec9b99b381b",
-  "releaseDate": "2026-12-10T05:04:29Z",
-  "notes": "大幅对齐 Chrome / Edge 常用功能：书签（Ctrl+D 收藏、书签栏 Ctrl+Shift+B、书签管理 Ctrl+Shift+O）；历史记录（Ctrl+H，可搜索、可清空）；下载管理（Ctrl+J，进度/打开/取消）；页内查找 Ctrl+F（上/下、命中计数）；地址栏输入建议（书签+历史下拉）；缩放 Ctrl+= / Ctrl+- / Ctrl+0；标签右键菜单（关闭其他/右侧、复制网址）、双击标签栏空白新建、Ctrl+Tab 切换、Ctrl+1~9 跳转、Ctrl+Shift+T 恢复关闭；Alt+←/→ 前进后退、Esc 停止加载、F11 全屏、F12 开发者工具、Ctrl+P 打印、Ctrl+Shift+R 强制刷新、Ctrl+Shift+Del 清除 Cookie。视频全屏会自动跟随。书签/历史/下载记录都存在 UserData 里，更新不丢。",
+  "size": 64929734,
+  "sha256": "9be169e6e3814b48f904da53db9395d3fb2040e49a6d4d6e9696cce5b6b6f10f",
+  "releaseDate": "2026-12-10T05:07:34Z",
+  "notes": "标签页可以拖动排序了（像 Edge）：按住标签左右拖，被拖的标签变淡、跟随鼠标显示浮动标签，落点处显示蓝色竖条，松手即重排；拖动不会刷新页面，地址栏也不会闪。会话恢复按新顺序保存。",
   "channel": "stable"
 }
