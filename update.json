@@ -1,11 +1,11 @@
 {
-  "versionCode": 5,
-  "versionName": "1.1.3",
-  "packageUrlDoubao": "https://aka.doubaocdn.com/s/ivTMLXDia3",
+  "versionCode": 6,
+  "versionName": "1.2.0",
+  "packageUrlDoubao": "https://aka.doubaocdn.com/s/ZufEcKFn1b",
   "packageUrlGithub": "",
-  "size": 64911178,
-  "sha256": "f70c5d2957147bdd7b5e5d6c688d0c809bb2d858de90c408268f77dd788abd69",
-  "releaseDate": "2026-12-10T04:57:20Z",
-  "notes": "每个标签页右侧新增关闭叉号：鼠标悬停变红，左键点击直接关闭对应标签（不需先切过去），中键点标签任意位置也可关闭；关闭后右侧标签自动补齐，标签宽度随标题自适应。原有工具栏 ✕、Ctrl+W 不受影响。",
+  "size": 64928746,
+  "sha256": "a7857ab756807c4f0a311b852b76062572ab629b0f79313380b36ec9b99b381b",
+  "releaseDate": "2026-12-10T05:04:29Z",
+  "notes": "大幅对齐 Chrome / Edge 常用功能：书签（Ctrl+D 收藏、书签栏 Ctrl+Shift+B、书签管理 Ctrl+Shift+O）；历史记录（Ctrl+H，可搜索、可清空）；下载管理（Ctrl+J，进度/打开/取消）；页内查找 Ctrl+F（上/下、命中计数）；地址栏输入建议（书签+历史下拉）；缩放 Ctrl+= / Ctrl+- / Ctrl+0；标签右键菜单（关闭其他/右侧、复制网址）、双击标签栏空白新建、Ctrl+Tab 切换、Ctrl+1~9 跳转、Ctrl+Shift+T 恢复关闭；Alt+←/→ 前进后退、Esc 停止加载、F11 全屏、F12 开发者工具、Ctrl+P 打印、Ctrl+Shift+R 强制刷新、Ctrl+Shift+Del 清除 Cookie。视频全屏会自动跟随。书签/历史/下载记录都存在 UserData 里，更新不丢。",
   "channel": "stable"
 }
