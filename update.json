@@ -1,11 +1,11 @@
 {
-  "versionCode": 9,
-  "versionName": "1.2.3",
-  "packageUrlDoubao": "https://aka.doubaocdn.com/s/TglKLv8BSm",
+  "versionCode": 10,
+  "versionName": "1.2.4",
+  "packageUrlDoubao": "https://aka.doubaocdn.com/s/KVFzzKpmMY",
   "packageUrlGithub": "",
-  "size": 64934376,
-  "sha256": "6ed88a98a6e8dc71c84dbda467508c8d37a32c72a831e8a36c3eafa0cb9f123f",
-  "releaseDate": "2026-12-10T13:15:00Z",
-  "notes": "外观统一升级：工具栏按钮改为无边框圆角悬停样式，地址栏改为圆角描边输入框（获得焦点时描边变蓝），书签栏改成自适应宽度的胶囊，状态栏分左右两区（右侧显示缩放比例与进行中下载数），工具栏与状态栏各加一条细分隔线，标签页之间留出缝隙、选中页更接近 Edge 的浮起感，标签条尾部新增「+」新建按钮，右键菜单改为浅色低对比度渲染，书签/历史/下载三个管理窗口按钮统一成圆角白底。功能与数据位置不变。",
+  "size": 64947132,
+  "sha256": "2f83014f8db84f68831c023801d1b883fd7c7714d5b5350f0795b44d30dba2ad",
+  "releaseDate": "2026-12-13T14:48:00Z",
+  "notes": "新增代理功能（Ctrl+Shift+P，或点状态栏右下角的代理字样）：四种模式——直连 / 跟随系统 / 手动节点 / 自动配置脚本(PAC)；节点支持 HTTP、HTTPS、SOCKS5 三类，可填账号密码（内核 407 时会自动带上）；节点表可添加、修改、删除、设为当前、导出为链接，也能粘贴 socks5:// 或 http:// 链接、整段 Base64 订阅，vmess/ss/trojan 会明确告知内核不支持；一键测试全部节点，显示经代理请求 204 探针的真实耗时；直连规则支持局域网与私有网段、*.cn 国内域名、自定义域名清单（a.com / .a.com / *.a.com，粘整条网址也行）；PAC 填了地址就用远程脚本，留空则按当前节点和直连规则生成等效分流，不依赖内核的 PAC 引擎。☰ 菜单里有代理设置入口、快速切换代理子菜单、重启浏览器。代理参数为内核进程级开关，改完会提示重启，重启后标签页自动恢复。",
   "channel": "stable"
 }
